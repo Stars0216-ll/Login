@@ -1,0 +1,1 @@
+下载完后，请先进入Login_demo文件夹，在终端运行npm install安装必要的依赖，再在终端Login_demo内输入npm run dev运行项目
